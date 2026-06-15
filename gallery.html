@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Learner's Pride | Kharar Tuition Centre</title>
+  <meta name="description" content="Photos from Learner's Pride — Kharar's trusted tuition centre for Classes 6–12. See our classrooms, students, and learning environment." />
+  <link rel="icon" type="image/png" href="images/logo.png" /><link rel="manifest" href="site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;0,800;0,900;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    :root{--brand-primary:#C8553D;--brand-accent:#E9A23B;--brand-ink:#2B2118;--brand-cream:#FBF6EE;--brand-soft:#F3E7D6;--brand-dark:#241A12;}
+    *{box-sizing:border-box;margin:0;padding:0}body{font-family:'DM Sans',system-ui,sans-serif;background:var(--brand-cream);color:var(--brand-ink);overflow-x:hidden}
+    #navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:18px 0;transition:all .3s}.nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+    #scroll-progress{position:fixed;top:0;left:0;width:0;height:3px;background:var(--brand-accent);z-index:9999}
+    .gallery-masonry{columns:4 280px;column-gap:16px;padding:0;}
+    .gallery-masonry-item{break-inside:avoid;margin-bottom:16px;border-radius:12px;overflow:hidden;cursor:pointer;position:relative;transition:transform .3s;}
+    .gallery-masonry-item:hover{transform:scale(1.02);}
+    .gallery-masonry-item img{width:100%;display:block;border-radius:12px;}
+    .gallery-masonry-item .gallery-overlay{position:absolute;inset:0;background:rgba(36,26,18,.5);opacity:0;transition:opacity .3s;display:flex;align-items:center;justify-content:center;border-radius:12px;}
+    .gallery-masonry-item:hover .gallery-overlay{opacity:1;}
+    .gallery-masonry-item .gallery-overlay i{color:#fff;font-size:1.8rem;}
+    @media(max-width:768px){.gallery-masonry{columns:2 160px;}}
+    @media(max-width:480px){.gallery-masonry{columns:2 120px;}}
+  </style>
+</head>
+<body>
+<div id="scroll-progress"></div>
+<div id="cursor-dot"></div><div id="cursor-ring"></div>
+
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">
+      <img src="images/logo.png" width="44" height="44" loading="eager" alt="Learner's Pride"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+      <div class="img-fallback" style="width:44px;height:44px;border-radius:8px;"></div>
+      <div class="nav-logo-text"><strong>Learner's Pride</strong><span>Kharar, Punjab</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li><li><a href="/about">About</a></li><li><a href="/services">Programs</a></li>
+      <li><a href="/gallery" class="active" aria-current="page">Gallery</a></li><li><a href="/contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:PHONE_NUMBER" class="btn btn-ghost"><i class="fa-solid fa-phone"></i> Call Us</a>
+      <button class="btn btn-primary" onclick="openPopup()">Free Demo Class</button>
+    </div>
+    <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="/">Home</a><a href="/about">About</a><a href="/services">Programs</a><a href="/gallery" class="active">Gallery</a><a href="/contact">Contact</a>
+  <div class="nav-drawer-cta"><a href="tel:PHONE_NUMBER" class="btn btn-outline"><i class="fa-solid fa-phone"></i> Call</a><button class="btn btn-primary" onclick="openPopup()">Free Demo</button></div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="section-inner">
+    <div class="eyebrow" style="justify-content:center;">Our Space</div>
+    <h1 class="page-hero-title">Life at <span class="highlight">Learner's Pride</span></h1>
+    <p class="page-hero-sub">A glimpse into our classrooms, our students, and the environment where learning happens.</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section bg-soft" aria-labelledby="gallery-heading">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="eyebrow">Photo Gallery</div>
+      <h2 class="section-title" id="gallery-heading">See Our <span class="highlight">Institute</span></h2>
+      <p class="section-desc" style="text-align:center;margin:0 auto;">A look inside our classrooms, students, and the environment where learning happens.</p>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-bar" role="group" aria-label="Filter gallery by category">
+      <button class="filter-btn active" onclick="filterGallery('all', this)" aria-pressed="true">
+        <i class="fa-solid fa-border-all"></i> All Photos
+      </button>
+      <button class="filter-btn" onclick="filterGallery('classroom', this)" aria-pressed="false">
+        <i class="fa-solid fa-chalkboard"></i> Classrooms
+      </button>
+      <button class="filter-btn" onclick="filterGallery('students', this)" aria-pressed="false">
+        <i class="fa-solid fa-user-graduate"></i> Students
+      </button>
+      <button class="filter-btn" onclick="filterGallery('institute', this)" aria-pressed="false">
+        <i class="fa-solid fa-building-columns"></i> Institute
+      </button>
+    </div>
+
+    <div class="gallery-masonry" role="list" aria-label="Photo gallery">
+
+      <div class="gallery-masonry-item reveal" data-category="institute" role="listitem" onclick="openLightbox(0)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t.jpg"
+             width="600" height="450" loading="lazy" alt="Learner's Pride institute exterior"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:200px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="students" role="listitem" onclick="openLightbox(1)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%281%29.jpg"
+             width="600" height="700" loading="lazy" alt="Students learning at Learner's Pride"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:240px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="classroom" role="listitem" onclick="openLightbox(2)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%282%29.jpg"
+             width="600" height="400" loading="lazy" alt="Learner's Pride classroom"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:200px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="students" role="listitem" onclick="openLightbox(3)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%283%29.jpg"
+             width="600" height="600" loading="lazy" alt="Teaching session"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:220px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="institute" role="listitem" onclick="openLightbox(4)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%284%29.jpg"
+             width="600" height="450" loading="lazy" alt="Students at Learner's Pride"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:200px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="classroom" role="listitem" onclick="openLightbox(5)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%285%29.jpg"
+             width="600" height="800" loading="lazy" alt="Learner's Pride environment"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:260px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="students" role="listitem" onclick="openLightbox(6)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%286%29.jpg"
+             width="600" height="400" loading="lazy" alt="Learner's Pride"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:200px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="classroom" role="listitem" onclick="openLightbox(7)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%287%29.jpg"
+             width="600" height="600" loading="lazy" alt="Study session"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:220px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="students" role="listitem" onclick="openLightbox(8)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%289%29.jpg"
+             width="600" height="450" loading="lazy" alt="Learner's Pride students"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:200px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="institute" role="listitem" onclick="openLightbox(9)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%2810%29.jpg"
+             width="600" height="700" loading="lazy" alt="Faculty at Learner's Pride"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:240px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="classroom" role="listitem" onclick="openLightbox(10)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%2811%29.jpg"
+             width="600" height="400" loading="lazy" alt="Learner's Pride"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:200px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="students" role="listitem" onclick="openLightbox(11)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%2812%29.jpg"
+             width="600" height="500" loading="lazy" alt="Learner's Pride institute"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:220px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="institute" role="listitem" onclick="openLightbox(12)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%2813%29.jpg"
+             width="600" height="600" loading="lazy" alt="Students studying"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:220px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="students" role="listitem" onclick="openLightbox(13)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%2814%29.jpg"
+             width="600" height="450" loading="lazy" alt="Learner's Pride photo"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:200px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="classroom" role="listitem" onclick="openLightbox(14)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%2815%29.jpg"
+             width="600" height="700" loading="lazy" alt="Learner's Pride photo"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:240px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="students" role="listitem" onclick="openLightbox(15)">
+        <img src="images/learner-s-pride-where-learners-take-pride-in-learning-guru-t%20%2816%29.jpg"
+             width="600" height="400" loading="lazy" alt="Learner's Pride photo"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:200px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+      <div class="gallery-masonry-item reveal" data-category="institute" role="listitem" onclick="openLightbox(16)">
+        <img src="images/0172PX172-X172-231228144247-J2N1.jpg"
+             width="600" height="500" loading="lazy" alt="Learner's Pride photo"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="img-fallback" style="height:220px;background:var(--brand-soft);border-radius:12px;"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="section-inner" style="position:relative;z-index:1;text-align:center;">
+    <h2>Like What You See? <span class="highlight">Visit Us</span></h2>
+    <p>Book a free demo class and experience Learner's Pride in person.</p>
+    <div class="cta-actions">
+      <button class="btn btn-primary" onclick="openPopup()" style="font-size:1rem;padding:14px 28px;"><i class="fa-solid fa-calendar-check"></i> Book Free Demo</button>
+      <a href="/contact" class="btn" style="background:rgba(255,255,255,0.1);color:#fff;border:1.5px solid rgba(255,255,255,0.25);font-size:1rem;padding:14px 28px;border-radius:8px;"><i class="fa-solid fa-location-dot"></i> Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox" aria-modal="true">
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close lightbox"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lightbox-prev" onclick="prevLightbox()" aria-label="Previous image"><i class="fa-solid fa-arrow-left"></i></button>
+  <img id="lightbox-img" src="" alt="Gallery image" style="max-width:90vw;max-height:85vh;border-radius:12px;" />
+  <button class="lightbox-next" onclick="nextLightbox()" aria-label="Next image"><i class="fa-solid fa-arrow-right"></i></button>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo"><img src="images/logo.png" width="40" height="40" loading="lazy" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/><div class="img-fallback" style="width:40px;height:40px;border-radius:8px;background:rgba(255,255,255,0.1);"></div><div class="footer-logo-text"><strong>Learner's Pride</strong></div></div>
+      <p class="footer-tagline">Where Learners Take Pride In Learning.</p>
+      <div class="footer-social"><a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://wa.me/WHATSAPP_NUMBER" class="social-btn" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div>
+    </div>
+    <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="/">Home</a></li><li><a href="/about">About</a></li><li><a href="/services">Programs</a></li><li><a href="/gallery">Gallery</a></li><li><a href="/contact">Contact</a></li></ul></div>
+    <div class="footer-col"><h4>Programs</h4><ul><li><a href="/services">Foundation (Cl. 6–8)</a></li><li><a href="/services">Board Prep (Cl. 9–10)</a></li><li><a href="/services">Senior Secondary</a></li><li><a href="/contact">Free Demo Class</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:PHONE_NUMBER"><i class="fa-solid fa-phone" style="margin-right:6px;color:var(--brand-accent)"></i>Call Now</a></li><li><a href="https://wa.me/WHATSAPP_NUMBER" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" style="margin-right:6px;color:#25d366"></i>WhatsApp</a></li><li><a href="/contact" style="font-size:0.82rem;">No. 61, Gurudwara Road, Kharar</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2025 Learner's Pride, Kharar.</p></div>
+</footer>
+
+<!-- POPUP & FABS (shared) -->
+<div class="popup-overlay" id="lead-popup" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+  <div class="popup-box">
+    <button class="popup-close" onclick="closePopup()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="popup-badge"><i class="fa-solid fa-gift"></i> 100% Free</div>
+    <h2 class="popup-title" id="popup-title">Book Your Free Demo Class</h2>
+    <p class="popup-sub">See how Learner's Pride helps Class 6–12 students — no fees for the first class.</p>
+    <form id="demo-form" novalidate>
+      <div class="form-group"><label for="p-name">Name</label><input type="text" id="p-name" placeholder="Your name" /><div class="form-error" id="err-name">Please enter your name.</div></div>
+      <div class="form-group"><label for="p-phone">Phone</label><input type="tel" id="p-phone" placeholder="10-digit number" /><div class="form-error" id="err-phone">Please enter a valid number.</div></div>
+      <div class="form-group"><label for="p-class">Class</label><select id="p-class"><option value="">Select class</option><option value="6">Class 6</option><option value="7">Class 7</option><option value="8">Class 8</option><option value="9">Class 9</option><option value="10">Class 10</option><option value="11">Class 11</option><option value="12">Class 12</option></select><div class="form-error" id="err-class">Please select a class.</div></div>
+      <div class="form-group"><label for="p-subject">Subject</label><input type="text" id="p-subject" placeholder="e.g. Mathematics" /><div class="form-error" id="err-subject">Please enter a subject.</div></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;padding:14px;font-size:1rem;justify-content:center;border-radius:10px;"><i class="fa-solid fa-paper-plane"></i> Book My Free Demo</button>
+    </form>
+    <div class="popup-thanks" id="popup-thanks"><i class="fa-solid fa-circle-check"></i><h3>You're booked!</h3><p>We'll reach out on WhatsApp shortly.</p></div>
+  </div>
+</div>
+<div class="chat-panel" id="chat-panel">
+  <div class="chat-header"><div class="chat-avatar"><i class="fa-solid fa-graduation-cap"></i></div><div class="chat-header-text"><strong>Learner's Pride</strong><span>Usually replies in minutes</span></div><div class="chat-online"></div></div>
+  <div class="chat-body">
+    <div class="chat-greeting">Hi! Looking for tuition for Classes 6–12? Ask us anything 👋</div>
+    <div class="chat-replies">
+      <button class="chat-reply" onclick="window.open('https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+can+you+share+details+about+your+tuition+batches%3F','_blank')"><i class="fa-solid fa-book" style="margin-right:6px;"></i>Course Details</button>
+      <button class="chat-reply" onclick="window.open('https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+what+are+your+batch+timings%3F','_blank')"><i class="fa-solid fa-clock" style="margin-right:6px;"></i>Class Timings</button>
+      <button class="chat-reply" onclick="window.open('https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+where+exactly+is+Learner%27s+Pride+located%3F','_blank')"><i class="fa-solid fa-location-dot" style="margin-right:6px;"></i>Location</button>
+      <button class="chat-reply" onclick="window.open('https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+can+you+share+the+fee+details%3F','_blank')"><i class="fa-solid fa-indian-rupee-sign" style="margin-right:6px;"></i>Fees</button>
+    </div>
+  </div>
+</div>
+<button class="fab-chat" id="fab-chat" onclick="toggleChat()" aria-label="Chat" aria-expanded="false"><i class="fa-solid fa-comments" id="chat-icon"></i></button>
+<a href="https://wa.me/WHATSAPP_NUMBER" class="fab-wa" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<div class="mobile-sticky-bar"><a href="tel:PHONE_NUMBER" class="ms-call"><i class="fa-solid fa-phone"></i><span>Call</span></a><a href="https://wa.me/WHATSAPP_NUMBER" class="ms-wa" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>
+window.addEventListener('scroll',()=>{const p=document.getElementById('scroll-progress');p.style.width=(document.documentElement.scrollTop/(document.documentElement.scrollHeight-document.documentElement.clientHeight)*100)+'%';document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>80);});
+const dot=document.getElementById('cursor-dot'),ring=document.getElementById('cursor-ring');
+document.addEventListener('mousemove',e=>{dot.style.left=e.clientX+'px';dot.style.top=e.clientY+'px';setTimeout(()=>{ring.style.left=e.clientX+'px';ring.style.top=e.clientY+'px';},80);});
+const hb=document.getElementById('hamburger'),dr=document.getElementById('nav-drawer');
+hb.addEventListener('click',()=>{const o=hb.classList.toggle('open');dr.classList.toggle('open',o);document.body.classList.toggle('mobile-menu-open',o);hb.setAttribute('aria-expanded',o);});
+const io=new IntersectionObserver(e=>e.forEach(en=>{if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target);}}),{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// Gallery Filter
+function filterGallery(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+  btn.classList.add('active'); btn.setAttribute('aria-pressed','true');
+  document.querySelectorAll('.gallery-masonry-item').forEach(item => {
+    const show = cat === 'all' || item.dataset.category === cat;
+    item.classList.toggle('hidden', !show);
+  });
+}
+
+// Lightbox
+const galleryImages = [
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t.jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (1).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (2).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (3).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (4).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (5).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (6).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (7).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (9).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (10).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (11).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (12).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (13).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (14).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (15).jpg',
+  'images/learner-s-pride-where-learners-take-pride-in-learning-guru-t (16).jpg',
+  'images/0172PX172-X172-231228144247-J2N1.jpg'
+];
+let currentLB = 0;
+function openLightbox(idx){currentLB=idx;document.getElementById('lightbox-img').src=galleryImages[idx];document.getElementById('lightbox').classList.add('open');document.body.style.overflow='hidden';}
+function closeLightbox(){document.getElementById('lightbox').classList.remove('open');document.body.style.overflow='';}
+function prevLightbox(){currentLB=(currentLB-1+galleryImages.length)%galleryImages.length;document.getElementById('lightbox-img').src=galleryImages[currentLB];}
+function nextLightbox(){currentLB=(currentLB+1)%galleryImages.length;document.getElementById('lightbox-img').src=galleryImages[currentLB];}
+document.getElementById('lightbox').addEventListener('click',function(e){if(e.target===this)closeLightbox();});
+document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')prevLightbox();if(e.key==='ArrowRight')nextLightbox();if(e.key==='Escape'){closeLightbox();closePopup();}});
+
+let popupShown=false;
+function openPopup(){if(popupShown)return;document.getElementById('lead-popup').classList.add('show');popupShown=true;document.body.style.overflow='hidden';}
+function closePopup(){document.getElementById('lead-popup').classList.remove('show');document.body.style.overflow='';}
+document.getElementById('lead-popup').addEventListener('click',function(e){if(e.target===this)closePopup();});
+if(!sessionStorage.getItem('lp_popup_shown')){setTimeout(()=>{openPopup();sessionStorage.setItem('lp_popup_shown','1');},8000);}
+document.getElementById('demo-form').addEventListener('submit',function(e){
+  e.preventDefault();const name=document.getElementById('p-name').value.trim(),phone=document.getElementById('p-phone').value.trim().replace(/\D/g,''),cls=document.getElementById('p-class').value,subj=document.getElementById('p-subject').value.trim();
+  let valid=true;['err-name','err-phone','err-class','err-subject'].forEach(id=>document.getElementById(id).classList.remove('show'));
+  if(!name){document.getElementById('err-name').classList.add('show');valid=false;}if(phone.length<10){document.getElementById('err-phone').classList.add('show');valid=false;}if(!cls){document.getElementById('err-class').cla

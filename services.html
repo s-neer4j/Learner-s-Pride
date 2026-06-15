@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programs — Learner's Pride | Classes 6–12 Tuition Kharar</title>
+  <meta name="description" content="Explore Learner's Pride tuition programs for Classes 6–12 in Kharar. Foundation, Board Prep, and Senior Secondary batches. CBSE & PSEB aligned." />
+  <link rel="icon" type="image/png" href="images/logo.png" /><link rel="manifest" href="site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;0,800;0,900;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    :root{--brand-primary:#C8553D;--brand-accent:#E9A23B;--brand-ink:#2B2118;--brand-cream:#FBF6EE;--brand-soft:#F3E7D6;--brand-dark:#241A12;}
+    *{box-sizing:border-box;margin:0;padding:0}body{font-family:'DM Sans',system-ui,sans-serif;background:var(--brand-cream);color:var(--brand-ink);overflow-x:hidden}
+    #navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:18px 0;transition:all .3s}.nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+    #scroll-progress{position:fixed;top:0;left:0;width:0;height:3px;background:var(--brand-accent);z-index:9999}
+  </style>
+</head>
+<body>
+<div id="scroll-progress"></div>
+<div id="cursor-dot"></div><div id="cursor-ring"></div>
+
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">
+      <img src="images/logo.png" width="44" height="44" loading="eager" alt="Learner's Pride"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+      <div class="img-fallback" style="width:44px;height:44px;border-radius:8px;"></div>
+      <div class="nav-logo-text"><strong>Learner's Pride</strong><span>Kharar, Punjab</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li><li><a href="/about">About</a></li>
+      <li><a href="/services" class="active" aria-current="page">Programs</a></li>
+      <li><a href="/gallery">Gallery</a></li><li><a href="/contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:PHONE_NUMBER" class="btn btn-ghost"><i class="fa-solid fa-phone"></i> Call Us</a>
+      <button class="btn btn-primary" onclick="openPopup()">Free Demo Class</button>
+    </div>
+    <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="/">Home</a><a href="/about">About</a><a href="/services" class="active">Programs</a><a href="/gallery">Gallery</a><a href="/contact">Contact</a>
+  <div class="nav-drawer-cta">
+    <a href="tel:PHONE_NUMBER" class="btn btn-outline"><i class="fa-solid fa-phone"></i> Call</a>
+    <button class="btn btn-primary" onclick="openPopup()">Free Demo</button>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="section-inner">
+    <div class="eyebrow" style="justify-content:center;">What We Teach</div>
+    <h1 class="page-hero-title">Our <span class="highlight">Programs</span></h1>
+    <p class="page-hero-sub">Three structured batches for Classes 6–12 — each designed for a student's exact stage of learning.</p>
+  </div>
+</section>
+
+<!-- PROGRAMS DETAIL -->
+<section class="section bg-cream" aria-labelledby="prog-heading">
+  <span class="section-numeral" aria-hidden="true">01</span>
+  <div class="section-inner">
+    <div class="section-header center">
+      <h2 class="section-title" id="prog-heading">Choose Your <span class="highlight">Batch</span></h2>
+      <p class="section-desc" style="text-align:center;margin:0 auto;">Hover or tap a card to see full details. All batches include doubt sessions, regular tests, and parent updates.</p>
+    </div>
+    <div class="services-grid">
+
+      <article class="service-card reveal" aria-label="Foundation batch">
+        <div class="service-card-inner">
+          <div class="service-front">
+            <div class="service-icon"><i class="fa-solid fa-seedling"></i></div>
+            <div class="service-level">Classes 6 – 8</div>
+            <h3 class="service-name">Foundation Program</h3>
+            <p class="service-outcome">Strong concept base across all core subjects. The right start that makes every year ahead easier.</p>
+            <div style="margin-top:auto;padding-top:20px;">
+              <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                <!-- TODO: Fill real subjects for Classes 6–8 -->
+                <span style="background:rgba(200,85,61,0.08);color:var(--brand-primary);padding:4px 10px;border-radius:6px;font-size:0.78rem;font-weight:600;">Maths</span>
+                <span style="background:rgba(200,85,61,0.08);color:var(--brand-primary);padding:4px 10px;border-radius:6px;font-size:0.78rem;font-weight:600;">Science</span>
+                <span style="background:rgba(200,85,61,0.08);color:var(--brand-primary);padding:4px 10px;border-radius:6px;font-size:0.78rem;font-weight:600;">English</span>
+                <span style="background:rgba(200,85,61,0.08);color:var(--brand-primary);padding:4px 10px;border-radius:6px;font-size:0.78rem;font-weight:600;">SST</span>
+              </div>
+            </div>
+            <div class="service-flip-hint" style="margin-top:16px;"><i class="fa-solid fa-rotate"></i> Hover for details</div>
+          </div>
+          <div class="service-back" aria-hidden="true">
+            <h3 class="service-back-title">Foundation Program</h3>
+            <p class="service-back-desc">Classes 6–8 are where study habits form. We focus on genuine understanding — not rote learning — so students have a rock-solid base for board years.</p>
+            <ul class="service-outcomes">
+              <li><i class="fa-solid fa-check-circle"></i> Conceptual clarity in all core subjects</li>
+              <li><i class="fa-solid fa-check-circle"></i> Weekly tests with personalised feedback</li>
+              <li><i class="fa-solid fa-check-circle"></i> Monthly parent progress reports</li>
+            </ul>
+            <p class="service-back-fee">
+              Subjects: <strong><!-- TODO -->Maths, Science, English, SST</strong><br>
+              Fee: <strong><!-- TODO: FILL fee -->On enquiry</strong> &nbsp;|&nbsp; Batch: <strong><!-- TODO -->On enquiry</strong>
+            </p>
+            <a href="https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+I%27m+interested+in+the+Foundation+%28Classes+6%E2%80%938%29+batch+at+Learner%27s+Pride." class="service-wa-btn" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp"></i> Enquire on WhatsApp
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card reveal reveal-delay-1" aria-label="Board prep batch">
+        <div class="service-card-inner">
+          <div class="service-front">
+            <div class="service-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+            <div class="service-level">Classes 9 – 10</div>
+            <h3 class="service-name">Board Prep Batch</h3>
+            <p class="service-outcome">Board-ready from the first week. Regular mock tests, focused revision, and doubt clearing sessions.</p>
+            <div style="margin-top:auto;padding-top:20px;">
+              <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                <span style="background:rgba(200,85,61,0.08);color:var(--brand-primary);padding:4px 10px;border-radius:6px;font-size:0.78rem;font-weight:600;">Maths</span>
+                <span style="background:rgba(200,85,61,0.08);color:var(--brand-primary);padding:4px 10px;border-radius:6px;font-size:0.78rem;font-weight:600;">Science</span>
+                <span style="background:rgba(200,85,61,0.08);color:var(--brand-primary);padding:4px 10px;border-radius:6px;font-size:0.78rem;font-weight:600;">SST</span>
+                <span style="background:rgba(200,85,61,0.08);color:var(--brand-primary);padding:4px 10px;border-radius:6px;font-size:0.78rem;font-weight:600;">English</span>
+              </div>
+            </div>
+            <div class="service-flip-hint" style="margin-top:16px;"><i class="fa-solid fa-rotate"></i> Hover for details</div>
+          </div>
+          <div class="service-back" aria-hidden="true">
+            <h3 class="service-back-title">Board Prep Batch</h3>
+            <p class="service-back-desc">CBSE &amp; PSEB aligned coaching for Classes 9–10. Full chapter coverage, board-pattern mock papers, and thorough doubt clearing — so no student faces board day unprepared.</p>
+            <ul class="service-outcomes">
+              <li><i class="fa-solid fa-check-circle"></i> Full syllabus coverage with chapter tests</li>
+              <li><i class="fa-solid fa-check-circle"></i> Board-pattern mock papers &amp; analysis</li>
+              <li><i class="fa-solid fa-check-circle"></i> Dedicated doubt-clearing sessions</li>
+            </ul>
+            <p class="service-back-fee">
+              Subjects: <strong><!-- TODO -->Maths, Science, SST, English</strong><br>
+              Fee: <strong><!-- TODO: FILL fee -->On enquiry</strong> &nbsp;|&nbsp; Batch: <strong><!-- TODO -->On enquiry</strong>
+            </p>
+            <a href="https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+I%27m+interested+in+the+Board+Prep+%28Classes+9%E2%80%9310%29+batch+at+Learner%27s+Pride." class="service-wa-btn" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp"></i> Enquire on WhatsApp
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card reveal reveal-delay-2" aria-label="Senior secondary batch">
+        <div class="service-card-inner">
+          <div class="service-front">
+            <div class="service-icon"><i class="fa-solid fa-flask"></i></div>
+            <div class="service-level">Classes 11 – 12</div>
+            <h3 class="service-name">Senior Secondary</h3>
+            <p class="service-outcome">PCM, PCB &amp; Commerce stream coaching. Building the bridge to higher education &amp; competitive exams.</p>
+            <div style="margin-top:auto;padding-top:20px;">
+              <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                <span style="background:rgba(58,125,110,0.08);color:var(--brand-sage);padding:4px 10px;border-radius:6px;font-size:0.78rem;font-weight:600;">Physics</span>
+                <span style="background:rgba(58,125,110,0.08);color:var(--brand-sage);padding:4px 10px;border-radius:6px;font-size:0.78rem;font-weight:600;">Chemistry</span>
+                <span style="background:rgba(58,125,110,0.08);color:var(--brand-sage);padding:4px 10px;border-radius:6px;font-size:0.78rem;font-weight:600;">Maths</span>
+                <span style="background:rgba(58,125,110,0.08);color:var(--brand-sage);padding:4px 10px;border-radius:6px;font-size:0.78rem;font-weight:600;">Biology</span>
+              </div>
+            </div>
+            <div class="service-flip-hint" style="margin-top:16px;"><i class="fa-solid fa-rotate"></i> Hover for details</div>
+          </div>
+          <div class="service-back" aria-hidden="true">
+            <h3 class="service-back-title">Senior Secondary Batch</h3>
+            <p class="service-back-desc">Science and Commerce stream expert coaching for Classes 11–12. Small group sizes mean every student gets personalised attention through the most critical academic years.</p>
+            <ul class="service-outcomes">
+              <li><i class="fa-solid fa-check-circle"></i> Stream-specific expert faculty</li>
+              <li><i class="fa-solid fa-check-circle"></i> NCERT + reference book deep coverage</li>
+              <li><i class="fa-solid fa-check-circle"></i> JEE/NEET concept orientation (PCM/PCB)</li>
+            </ul>
+            <p class="service-back-fee">
+              Subjects: <strong><!-- TODO -->PCM / PCB / Commerce subjects</strong><br>
+              Fee: <strong><!-- TODO: FILL fee -->On enquiry</strong> &nbsp;|&nbsp; Batch: <strong><!-- TODO -->On enquiry</strong>
+            </p>
+            <a href="https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+I%27m+interested+in+the+Senior+Secondary+%28Classes+11%E2%80%9312%29+batch+at+Learner%27s+Pride." class="service-wa-btn" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp"></i> Enquire on WhatsApp
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INCLUDED -->
+<section class="section bg-soft" aria-labelledby="included-heading">
+  <span class="section-numeral" aria-hidden="true">02</span>
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="eyebrow">Every Batch Includes</div>
+      <h2 class="section-title" id="included-heading">More Than Just <span class="highlight">Lectures</span></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+      <div class="highlight-card reveal">
+        <div class="highlight-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+        <div class="highlight-body"><h4>Weekly Tests</h4><p>Chapter-wise and cumulative tests every week, graded and returned with individual feedback.</p></div>
+      </div>
+      <div class="highlight-card reveal reveal-delay-1">
+        <div class="highlight-icon"><i class="fa-solid fa-circle-question"></i></div>
+        <div class="highlight-body"><h4>Doubt Sessions</h4><p>Scheduled doubt-clearing within every batch — no question left unanswered before the next topic starts.</p></div>
+      </div>
+      <div class="highlight-card reveal reveal-delay-2">
+        <div class="highlight-icon"><i class="fa-solid fa-bell"></i></div>
+        <div class="highlight-body"><h4>Parent Updates</h4><p>Monthly progress reports and direct communication so parents are always in the picture.</p></div>
+      </div>
+      <div class="highlight-card reveal">
+        <div class="highlight-icon"><i class="fa-solid fa-book-open"></i></div>
+        <div class="highlight-body"><h4>Study Material</h4><p>Curated notes and practice sheets prepared by faculty — no need to buy expensive reference books separately.</p></div>
+      </div>
+      <div class="highlight-card reveal reveal-delay-1">
+        <div class="highlight-icon"><i class="fa-solid fa-users"></i></div>
+        <div class="highlight-body"><h4>Small Batches</h4><p>Every batch capped at a small size — so every student gets real attention, not just a seat.</p></div>
+      </div>
+      <div class="highlight-card reveal reveal-delay-2">
+        <div class="highlight-icon"><i class="fa-solid fa-gift"></i></div>
+        <div class="highlight-body"><h4>Free First Class</h4><p>Attend the first class at zero cost. No commitment, no fees — just experience the teaching quality for yourself.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SYLLABUS ACCORDION -->
+<section class="section bg-cream" aria-labelledby="syll-heading">
+  <span class="section-numeral" aria-hidden="true">03</span>
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="eyebrow">Detailed Syllabus</div>
+      <h2 class="section-title" id="syll-heading">What We <span class="highlight">Cover</span></h2>
+    </div>
+    <div class="accordion">
+      <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false" aria-controls="s1" onclick="toggleAccordion(this)">
+          <span><i class="fa-solid fa-seedling" style="margin-right:10px;color:var(--brand-accent)"></i>Classes 6–8 — Foundation Subjects</span>
+          <i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="accordion-body" id="s1">
+          <p>Full CBSE/PSEB syllabus for Classes 6, 7, and 8 across all core subjects.</p>
+          <ul><li>Mathematics</li><li>Science</li><li>English</li><li>Social Studies</li><li>Hindi / Punjabi</li></ul>
+          <!-- TODO: Confirm and fill actual subjects taught -->
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false" aria-controls="s2" onclick="toggleAccordion(this)">
+          <span><i class="fa-solid fa-book" style="margin-right:10px;color:var(--brand-accent)"></i>Classes 9–10 — Board Prep Subjects</span>
+          <i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="accordion-body" id="s2">
+          <p>Complete board syllabus with regular mock tests aligned to CBSE/PSEB patterns.</p>
+          <ul><li>Mathematics</li><li>Science (Physics/Chemistry/Biology)</li><li>Social Science</li><li>English</li><li>Hindi / Punjabi</li></ul>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false" aria-controls="s3" onclick="toggleAccordion(this)">
+          <span><i class="fa-solid fa-flask" style="margin-right:10px;color:var(--brand-accent)"></i>Classes 11–12 — Science (PCM)</span>
+          <i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="accordion-body" id="s3">
+          <p>In-depth Physics, Chemistry, Mathematics coaching with NCERT and reference book coverage.</p>
+          <ul><li>Physics</li><li>Chemistry</li><li>Mathematics</li><li>English</li></ul>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false" aria-controls="s4" onclick="toggleAccordion(this)">
+          <span><i class="fa-solid fa-dna" style="margin-right:10px;color:var(--brand-accent)"></i>Classes 11–12 — Science (PCB)</span>
+          <i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="accordion-body" id="s4">
+          <p>Biology-focused coaching with strong Chemistry and Physics fundamentals.</p>
+          <ul><li>Physics</li><li>Chemistry</li><li>Biology</li><li>English</li></ul>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false" aria-controls="s5" onclick="toggleAccordion(this)">
+          <span><i class="fa-solid fa-calculator" style="margin-right:10px;color:var(--brand-accent)"></i>Classes 11–12 — Commerce</span>
+          <i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="accordion-body" id="s5">
+          <p>Expert commerce coaching focused on practical understanding and board performance.</p>
+          <ul><li>Accountancy</li><li>Business Studies</li><li>Economics</li><li>Mathematics / Applied Maths</li><li>English</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BATCH SCHEDULE -->
+<section class="section bg-soft" aria-labelledby="schedule-heading">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="eyebrow">Timings & Availability</div>
+      <h2 class="section-title" id="schedule-heading">
+        Batch <span class="highlight">Schedule</span>
+      </h2>
+      <p class="section-desc" style="text-align:center;margin:0 auto;">
+        Classes run 6 days a week. Timings are structured so students aren't rushed — every session has time for doubts.
+      </p>
+    </div>
+
+    <div class="notice-banner reveal">
+      <i class="fa-solid fa-circle-info"></i>
+      <p><strong>New batch forming now.</strong> Seats are limited — book your free demo class to reserve your spot before they fill up.</p>
+    </div>
+
+    <div class="schedule-grid">
+      <div class="schedule-card reveal">
+        <div class="schedule-card-head">
+          <div class="level">Classes 6 – 8</div>
+          <h3>Foundation Program</h3>
+        </div>
+        <div class="schedule-card-body">
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-calendar-days"></i> Days</span>
+            <span class="value">Mon – Sat</span>
+          </div>
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-clock"></i> Timing</span>
+            <span class="value"><!-- TODO: Fill batch timing -->On enquiry</span>
+          </div>
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-users"></i> Batch Size</span>
+            <span class="value">Small batches</span>
+          </div>
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-indian-rupee-sign"></i> Monthly Fee</span>
+            <span class="value"><!-- TODO: FILL fee -->On enquiry</span>
+          </div>
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-certificate"></i> Board</span>
+            <span class="value">CBSE &amp; PSEB</span>
+          </div>
+        </div>
+        <a href="https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+I%27d+like+to+enquire+about+the+Foundation+batch+timings+and+fees." class="schedule-wa" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Ask About This Batch
+        </a>
+      </div>
+
+      <div class="schedule-card reveal reveal-delay-1">
+        <div class="schedule-card-head" style="background:var(--brand-primary);">
+          <div class="level">Classes 9 – 10</div>
+          <h3>Board Prep Batch</h3>
+        </div>
+        <div class="schedule-card-body">
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-calendar-days"></i> Days</span>
+            <span class="value">Mon – Sat</span>
+          </div>
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-clock"></i> Timing</span>
+            <span class="value"><!-- TODO: Fill batch timing -->On enquiry</span>
+          </div>
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-users"></i> Batch Size</span>
+            <span class="value">Small batches</span>
+          </div>
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-indian-rupee-sign"></i> Monthly Fee</span>
+            <span class="value"><!-- TODO: FILL fee -->On enquiry</span>
+          </div>
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-certificate"></i> Board</span>
+            <span class="value">CBSE &amp; PSEB</span>
+          </div>
+        </div>
+        <a href="https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+I%27d+like+to+enquire+about+the+Board+Prep+batch+timings+and+fees." class="schedule-wa" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Ask About This Batch
+        </a>
+      </div>
+
+      <div class="schedule-card reveal reveal-delay-2">
+        <div class="schedule-card-head">
+          <div class="level">Classes 11 – 12</div>
+          <h3>Senior Secondary</h3>
+        </div>
+        <div class="schedule-card-body">
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-calendar-days"></i> Days</span>
+            <span class="value">Mon – Sat</span>
+          </div>
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-clock"></i> Timing</span>
+            <span class="value"><!-- TODO: Fill batch timing -->On enquiry</span>
+          </div>
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-users"></i> Batch Size</span>
+            <span class="value">Small batches</span>
+          </div>
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-indian-rupee-sign"></i> Monthly Fee</span>
+            <span class="value"><!-- TODO: FILL fee -->On enquiry</span>
+          </div>
+          <div class="schedule-row">
+            <span class="label"><i class="fa-solid fa-certificate"></i> Board</span>
+            <span class="value">CBSE &amp; PSEB</span>
+          </div>
+        </div>
+        <a href="https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+I%27d+like+to+enquire+about+the+Senior+Secondary+batch+timings+and+fees." class="schedule-wa" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Ask About This Batch
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section class="section bg-cream" aria-labelledby="compare-heading">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="eyebrow">Quick Comparison</div>
+      <h2 class="section-title" id="compare-heading">
+        Which Batch Is Right <span class="highlight">For Your Child?</span>
+      </h2>
+    </div>
+
+    <div class="compare-wrap reveal">
+      <table class="compare-table compare-highlight">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Foundation<br><span style="font-weight:400;font-size:0.78rem;opacity:0.8;">Classes 6–8</span></th>
+            <th>Board Prep<br><span style="font-weight:400;font-size:0.78rem;opacity:0.8;">Classes 9–10</span></th>
+            <th>Senior Secondary<br><span style="font-weight:400;font-size:0.78rem;opacity:0.8;">Classes 11–12</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Classes Covered</td>
+            <td>6, 7, 8</td>
+            <td>9, 10</td>
+            <td>11, 12</td>
+          </tr>
+          <tr>
+            <td>Boards Covered</td>
+            <td>CBSE &amp; PSEB</td>
+            <td>CBSE &amp; PSEB</td>
+            <td>CBSE &amp; PSEB</td>
+          </tr>
+          <tr>
+            <td>Weekly Chapter Tests</td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+          </tr>
+          <tr>
+            <td>Monthly Mock Tests</td>
+            <td><i class="fa-solid fa-circle compare-dot"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+          </tr>
+          <tr>
+            <td>Board Pattern Practice</td>
+            <td><i class="fa-solid fa-circle compare-dot"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+          </tr>
+          <tr>
+            <td>Doubt Clearing Sessions</td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+          </tr>
+          <tr>
+            <td>Parent Progress Reports</td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+          </tr>
+          <tr>
+            <td>Stream Specialisation</td>
+            <td><i class="fa-solid fa-circle compare-dot"></i></td>
+            <td><i class="fa-solid fa-circle compare-dot"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+          </tr>
+          <tr>
+            <td>Entrance Exam Orientation</td>
+            <td><i class="fa-solid fa-circle compare-dot"></i></td>
+            <td><i class="fa-solid fa-circle compare-dot"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+          </tr>
+          <tr>
+            <td>Free Demo Class</td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+            <td><i class="fa-solid fa-check compare-check"></i></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="text-align:center;margin-top:20px;font-size:0.82rem;color:#9a8878;">
+      <i class="fa-solid fa-check compare-check"></i> = Included &nbsp;&nbsp; <i class="fa-solid fa-circle compare-dot"></i> = Not in this batch
+    </p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="section-inner" style="position:relative;z-index:1;text-align:center;">
+    <h2>Still Deciding? <span class="highlight">Try a Free Class</span></h2>
+    <p>The first class is completely free — no commitment required.</p>
+    <div class="cta-actions">
+      <button class="btn btn-primary" onclick="openPopup()" style="font-size:1rem;padding:14px 28px;"><i class="fa-solid fa-calendar-check"></i> Book Free Demo</button>
+      <a href="https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+I%27d+like+to+enquire+about+the+tuition+programs+at+Learner%27s+Pride." class="btn btn-whatsapp" target="_blank" rel="noopener" style="font-size:1rem;padding:14px 28px;"><i class="fa-brands fa-whatsapp"></i> Ask on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo"><img src="images/logo.png" width="40" height="40" loading="lazy" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/><div class="img-fallback" style="width:40px;height:40px;border-radius:8px;background:rgba(255,255,255,0.1);"></div><div class="footer-logo-text"><strong>Learner's Pride</strong></div></div>
+      <p class="footer-tagline">Where Learners Take Pride In Learning.</p>
+      <div class="footer-social"><a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://wa.me/WHATSAPP_NUMBER" class="social-btn" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a></div>
+    </div>
+    <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="/">Home</a></li><li><a href="/about">About</a></li><li><a href="/services">Programs</a></li><li><a href="/gallery">Gallery</a></li><li><a href="/contact">Contact</a></li></ul></div>
+    <div class="footer-col"><h4>Programs</h4><ul><li><a href="/services">Foundation (Cl. 6–8)</a></li><li><a href="/services">Board Prep (Cl. 9–10)</a></li><li><a href="/services">Senior Secondary</a></li><li><a href="/contact">Free Demo Class</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:PHONE_NUMBER"><i class="fa-solid fa-phone" style="margin-right:6px;color:var(--brand-accent)"></i>Call Now</a></li><li><a href="https://wa.me/WHATSAPP_NUMBER" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" style="margin-right:6px;color:#25d366"></i>WhatsApp</a></li><li><a href="/contact" style="font-size:0.82rem;">No. 61, Gurudwara Road, Kharar</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2025 Learner's Pride, Kharar.</p></div>
+</footer>
+
+<!-- POPUP -->
+<div class="popup-overlay" id="lead-popup" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+  <div class="popup-box">
+    <button class="popup-close" onclick="closePopup()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="popup-badge"><i class="fa-solid fa-gift"></i> 100% Free</div>
+    <h2 class="popup-title" id="popup-title">Book Your Free Demo Class</h2>
+    <p class="popup-sub">See how Learner's Pride helps Class 6–12 students — no fees for the first class.</p>
+    <form id="demo-form" novalidate>
+      <div class="form-group"><label for="p-name">Name</label><input type="text" id="p-name" placeholder="Your name" /><div class="form-error" id="err-name">Please enter your name.</div></div>
+      <div class="form-group"><label for="p-phone">Phone</label><input type="tel" id="p-phone" placeholder="10-digit number" /><div class="form-error" id="err-phone">Please enter a valid number.</div></div>
+      <div class="form-group"><label for="p-class">Class</label>
+        <select id="p-class"><option value="">Select class</option><option value="6">Class 6</option><option value="7">Class 7</option><option value="8">Class 8</option><option value="9">Class 9</option><option value="10">Class 10</option><option value="11">Class 11</option><option value="12">Class 12</option></select>
+        <div class="form-error" id="err-class">Please select a class.</div></div>
+      <div class="form-group"><label for="p-subject">Subject</label><input type="text" id="p-subject" placeholder="e.g. Mathematics" /><div class="form-error" id="err-subject">Please enter a subject.</div></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;padding:14px;font-size:1rem;justify-content:center;border-radius:10px;"><i class="fa-solid fa-paper-plane"></i> Book My Free Demo</button>
+    </form>
+    <div class="popup-thanks" id="popup-thanks"><i class="fa-solid fa-circle-check"></i><h3>You're booked!</h3><p>We'll reach out on WhatsApp shortly.</p></div>
+  </div>
+</div>
+
+<!-- FABs -->
+<div class="chat-panel" id="chat-panel">
+  <div class="chat-header"><div class="chat-avatar"><i class="fa-solid fa-graduation-cap"></i></div><div class="chat-header-text"><strong>Learner's Pride</strong><span>Usually replies in minutes</span></div><div class="chat-online"></div></div>
+  <div class="chat-body">
+    <div class="chat-greeting">Hi! Looking for tuition for Classes 6–12? Ask us anything 👋</div>
+    <div class="chat-replies">
+      <button class="chat-reply" onclick="window.open('https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+can+you+share+details+about+your+tuition+batches%3F','_blank')"><i class="fa-solid fa-book" style="margin-right:6px;"></i>Course Details</button>
+      <button class="chat-reply" onclick="window.open('https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+what+are+your+batch+timings%3F','_blank')"><i class="fa-solid fa-clock" style="margin-right:6px;"></i>Class Timings</button>
+      <button class="chat-reply" onclick="window.open('https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+where+exactly+is+Learner%27s+Pride+located%3F','_blank')"><i class="fa-solid fa-location-dot" style="margin-right:6px;"></i>Location</button>
+      <button class="chat-reply" onclick="window.open('https://wa.me/WHATSAPP_NUMBER?text=Hi%2C+can+you+share+the+fee+details%3F','_blank')"><i class="fa-solid fa-indian-rupee-sign" style="margin-right:6px;"></i>Fees</button>
+    </div>
+  </div>
+</div>
+<button class="fab-chat" id="fab-chat" onclick="toggleChat()" aria-label="Chat" aria-expanded="false"><i class="fa-solid fa-comments" id="chat-icon"></i></button>
+<a href="https://wa.me/WHATSAPP_NUMBER" class="fab-wa" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<div class="mobile-sticky-bar"><a href="tel:PHONE_NUMBER" class="ms-call"><i class="fa-solid fa-phone"></i><span>Call</span></a><a href="https://wa.me/WHATSAPP_NUMBER" class="ms-wa" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>
+window.addEventListener('scroll',()=>{const p=document.getElementById('scroll-progress');p.style.width=(document.documentElement.scrollTop/(document.documentElement.scrollHeight-document.documentElement.clientHeight)*100)+'%';document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>80);});
+const dot=document.getElementById('cursor-dot'),ring=document.getElementById('cursor-ring');
+document.addEventListener('mousemove',e=>{dot.style.left=e.clientX+'px';dot.style.top=e.clientY+'px';setTimeout(()=>{ring.style.left=e.clientX+'px';ring.style.top=e.clientY+'px';},80);});
+const hb=document.getElementById('hamburger'),dr=document.getElementById('nav-drawer');
+hb.addEventListener('click',()=>{const o=hb.classList.toggle('open');dr.classList.toggle('open',o);document.body.classList.toggle('mobile-menu-open',o);hb.setAttribute('aria-expanded',o);});
+const io=new IntersectionObserver(e=>e.forEach(en=>{if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target);}}),{threshold:0.15});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>io.observe(el));
+function toggleAccordion(btn){const body=document.getElementById(btn.getAttribute('aria-controls'));const isOpen=btn.classList.contains('open');document.querySelectorAll('.accordion-header').forEach(b=>{b.classList.remove('open');b.setAttribute('aria-expanded','false');const id=b.getAttribute('aria-controls');if(id)document.getElementById(id).classList.remove('open');});if(!isOpen){btn.classList.add('open');btn.setAttribute('aria-expanded','true');body.classList.add('open');}}
+let popupShown=false;
+function openPopup(){if(popupShown)return;document.getElementById('lead-popup').classList.add('show');popupShown=true;document.body.style.overflow='hidden';}
+function closePopup(){document.getElementById('lead-popup').classList.remove('show');document.body.style.overflow='';}
+document.getElementById('lead-popup').addEventListener('click',function(e){if(e.target===this)closePopup();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePopup();});
+if(!sessionStorage.getItem('lp_popup_shown')){setTimeout(()=>{openPopup();sessionStorage.setItem('lp_popup_shown','1');},8000);}
+document.getElementById('demo-form').addEventListener('submit',function(e){
+  e.preventDefault();const name=document.getElementById('p-name').value.trim(),phone=document.getElementById('p-phone').value.trim().replace(/\D/g,''),cls=document.getElementById('p-class').value,subj=document.getElementById('p-subject').value.trim();
+  let valid=true;['err-name','err-phone','err-class','err-subject'].forEach(id=>document.getElementById(id).classList.remove('show'));
+  if(!name){document.getElementById('err-name').classList.add('show');valid=false;}if(phone.length<10){document.getElementById('err-phone').classList.add('show');valid=false;}if(!cls){document.getElementById('err-class').classList.add('show');valid=false;}if(!subj){document.getElementById('err-subject').classList.add('show');valid=false;}
+  if(!valid)return;const msg=`Hi, I filled the form on your website. Name: ${name}, Phone: ${phone}, Class: ${cls}, Subject: ${subj}. I'd like a free demo class.`;
+  this.style.display='none';document.getElementById('popup-thanks').style.display='block';setTimeout(()=>window.open(`https://wa.me/WHATSAPP_NUMBER?text=${encodeURIComponent(msg)}`,'_blank'),800);
+});
+function toggleChat(){const p=document.getElementById('chat-panel'),b=document.getElementById('fab-chat'),ic=document.getElementById('chat-icon');const o=p.classList.toggle('open');b.classList.toggle('chat-open',o);b.setAttribute('aria-expanded',o);ic.className=o?'fa-solid fa-xmark':'fa-solid fa-comments';}
+if(window.gsap){gsap.from('.page-hero-title,.page-hero-sub,.page-hero .eyebrow',{y:30,opacity:0,stagger:0.15,duration:0.8,ease:'power3.out',delay:0.3});}
+</script>
+</body>
+</html>

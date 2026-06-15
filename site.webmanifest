@@ -1,0 +1,38 @@
+{
+  "name": "Learner's Pride — Kharar",
+  "short_name": "Learner's Pride",
+  "description": "Expert tuition for Classes 6–12 in Kharar, Punjab. Small batches, personal attention, real results.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF6EE",
+  "theme_color": "#C8553D",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education"],
+  "lang": "en-IN",
+  "shortcuts": [
+    {
+      "name": "Book Free Demo",
+      "url": "/contact",
+      "description": "Book a free demo class at Learner's Pride"
+    },
+    {
+      "name": "Our Programs",
+      "url": "/services",
+      "description": "View tuition programs for Classes 6–12"
+    }
+  ]
+}
