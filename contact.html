@@ -23,15 +23,15 @@
 
 <nav id="navbar" role="navigation" aria-label="Main navigation">
   <div class="nav-inner">
-    <a href="/" class="nav-logo">
+    <a href="index.html" class="nav-logo">
       <img src="images/logo.png" width="44" height="44" loading="eager" alt="Learner's Pride"
            onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
       <div class="img-fallback" style="width:44px;height:44px;border-radius:8px;"></div>
       <div class="nav-logo-text"><strong>Learner's Pride</strong><span>Kharar, Punjab</span></div>
     </a>
     <ul class="nav-links">
-      <li><a href="/">Home</a></li><li><a href="/about">About</a></li><li><a href="/services">Programs</a></li><li><a href="/gallery">Gallery</a></li>
-      <li><a href="/contact" class="active" aria-current="page">Contact</a></li>
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Programs</a></li><li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
     </ul>
     <div class="nav-cta">
       <a href="tel:PHONE_NUMBER" class="btn btn-ghost"><i class="fa-solid fa-phone"></i> Call Us</a>
@@ -41,7 +41,7 @@
   </div>
 </nav>
 <div class="nav-drawer" id="nav-drawer">
-  <a href="/">Home</a><a href="/about">About</a><a href="/services">Programs</a><a href="/gallery">Gallery</a><a href="/contact" class="active">Contact</a>
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Programs</a><a href="gallery.html">Gallery</a><a href="contact.html" class="active">Contact</a>
   <div class="nav-drawer-cta"><a href="tel:PHONE_NUMBER" class="btn btn-outline"><i class="fa-solid fa-phone"></i> Call</a><button class="btn btn-primary" onclick="openPopup()">Free Demo</button></div>
 </div>
 
@@ -227,6 +227,79 @@
   </div>
 </section>
 
+<!-- FAQ -->
+<section class="section bg-cream" aria-labelledby="contact-faq-heading">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="eyebrow">Common Questions</div>
+      <h2 class="section-title" id="contact-faq-heading">
+        Questions? We've Got <span class="highlight">Answers</span>
+      </h2>
+    </div>
+
+    <div class="faq-two-col" style="margin-top:48px;">
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false" onclick="toggleFaq(this)">
+            <span>What is the fee structure?</span>
+            <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+          </button>
+          <div class="faq-answer">
+            Fees vary by batch (Foundation, Board Prep, Senior Secondary) and the number of subjects. WhatsApp us or fill the form above and we'll share the current fee details immediately.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false" onclick="toggleFaq(this)">
+            <span>Can I visit the institute before enrolling?</span>
+            <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+          </button>
+          <div class="faq-answer">
+            Absolutely — walk-ins are welcome. Better yet, book a free demo class and your child gets to experience an actual session before you decide. No pressure, no fee.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false" onclick="toggleFaq(this)">
+            <span>What are the class timings?</span>
+            <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+          </button>
+          <div class="faq-answer">
+            Classes run Monday to Saturday. Specific timings vary by batch. WhatsApp us and we'll share the current schedule — we usually respond within a few minutes.
+          </div>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false" onclick="toggleFaq(this)">
+            <span>How do I reach Learner's Pride?</span>
+            <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+          </button>
+          <div class="faq-answer">
+            We're at No. 61, Gurudwara Road, GTB Nagar, Kharar, Punjab 140301. We're easily accessible from Kharar market, Sunny Enclave, and Landran Road. Call us and we'll guide you in.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false" onclick="toggleFaq(this)">
+            <span>Do you offer any trial or demo class?</span>
+            <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+          </button>
+          <div class="faq-answer">
+            Yes — the first class is completely free. No registration fee, no commitment. Use the form on this page to book, or just WhatsApp us. We'll set up a demo class within a day or two.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false" onclick="toggleFaq(this)">
+            <span>How quickly will you reply?</span>
+            <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+          </button>
+          <div class="faq-answer">
+            WhatsApp is fastest — we usually reply within a few minutes during teaching hours. Form submissions are responded to the same day. For urgent queries, call us directly.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer class="footer">
   <div class="footer-inner">
@@ -235,9 +308,9 @@
       <p class="footer-tagline">Where Learners Take Pride In Learning.</p>
       <div class="footer-social"><a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://wa.me/WHATSAPP_NUMBER" class="social-btn" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div>
     </div>
-    <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="/">Home</a></li><li><a href="/about">About</a></li><li><a href="/services">Programs</a></li><li><a href="/gallery">Gallery</a></li><li><a href="/contact">Contact</a></li></ul></div>
-    <div class="footer-col"><h4>Programs</h4><ul><li><a href="/services">Foundation (Cl. 6–8)</a></li><li><a href="/services">Board Prep (Cl. 9–10)</a></li><li><a href="/services">Senior Secondary</a></li><li><a href="/contact">Free Demo Class</a></li></ul></div>
-    <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:PHONE_NUMBER"><i class="fa-solid fa-phone" style="margin-right:6px;color:var(--brand-accent)"></i>Call Now</a></li><li><a href="https://wa.me/WHATSAPP_NUMBER" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" style="margin-right:6px;color:#25d366"></i>WhatsApp</a></li><li><a href="/contact" style="font-size:0.82rem;">No. 61, Gurudwara Road, Kharar</a></li></ul></div>
+    <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Programs</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="footer-col"><h4>Programs</h4><ul><li><a href="services.html">Foundation (Cl. 6–8)</a></li><li><a href="services.html">Board Prep (Cl. 9–10)</a></li><li><a href="services.html">Senior Secondary</a></li><li><a href="contact.html">Free Demo Class</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:PHONE_NUMBER"><i class="fa-solid fa-phone" style="margin-right:6px;color:var(--brand-accent)"></i>Call Now</a></li><li><a href="https://wa.me/WHATSAPP_NUMBER" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" style="margin-right:6px;color:#25d366"></i>WhatsApp</a></li><li><a href="contact.html" style="font-size:0.82rem;">No. 61, Gurudwara Road, Kharar</a></li></ul></div>
   </div>
   <div class="footer-bottom"><p>&copy; 2025 Learner's Pride, Kharar.</p></div>
 </footer>
@@ -284,6 +357,14 @@ const hb=document.getElementById('hamburger'),dr=document.getElementById('nav-dr
 hb.addEventListener('click',()=>{const o=hb.classList.toggle('open');dr.classList.toggle('open',o);document.body.classList.toggle('mobile-menu-open',o);hb.setAttribute('aria-expanded',o);});
 const io=new IntersectionObserver(e=>e.forEach(en=>{if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target);}}),{threshold:0.12});
 document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>io.observe(el));
+
+/* FAQ */
+function toggleFaq(btn) {
+  const answer = btn.nextElementSibling;
+  const isOpen = btn.classList.contains('open');
+  document.querySelectorAll('.faq-btn').forEach(b => { b.classList.remove('open'); b.setAttribute('aria-expanded','false'); b.nextElementSibling.classList.remove('open'); });
+  if (!isOpen) { btn.classList.add('open'); btn.setAttribute('aria-expanded','true'); answer.classList.add('open'); }
+}
 
 /* Contact form → WhatsApp */
 document.getElementById('contact-form').addEventListener('submit', function(e){
